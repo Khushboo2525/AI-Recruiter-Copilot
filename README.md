@@ -323,25 +323,6 @@ The LLM receives retrieved resume excerpts as context and is instructed to groun
 
 The application distinguishes between a technology being listed as a skill and its use being demonstrated through projects or professional experience.
 
-## Future Improvements
-
-- OCR support for scanned PDF resumes.
-- Candidate deduplication across multiple resume versions.
-- Improved candidate evaluation and ranking metrics.
-- Authentication and recruiter-specific workspaces.
-- Multi-tenant candidate data isolation.
-- Persistent conversation storage.
-- Production deployment and monitoring.
-- Improved evaluation of retrieval relevance and answer quality.
-
-## Author
-
-Khushboo Bhagchandani
-
-B.Tech – Computer Science and Engineering
-
-GitHub: https://github.com/Khushboo2525
-
 ---
 
 If you find this project interesting, feel free to explore the repository and share your feedback.
