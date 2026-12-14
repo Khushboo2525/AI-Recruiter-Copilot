@@ -1,0 +1,469 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+
+/* --------------------------------
+GLOBAL STYLES
+-------------------------------- */
+
+:root {
+--ink: #18231f;
+--muted: #69756e;
+--green: #1d654d;
+--pale: #edf3ed;
+--line: #dce5dd;
+--paper: #f7f8f4;
+--white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+margin: 0;
+background: var(--paper);
+color: var(--ink);
+font-family: 'DM Sans', sans-serif;
+}
+
+/* --------------------------------
+HEADER
+-------------------------------- */
+
+header {
+min-height: 72px;
+padding: 0 max(calc((100% - 1050px) / 2), 24px);
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+border-bottom: 1px solid var(--line);
+background: var(--white);
+
+}
+
+.brand {
+font-weight: 700;
+font-size: 18px;
+}
+
+.tag,
+.eyebrow {
+color: var(--green);
+font-size: 11px;
+font-weight: 700;
+letter-spacing: 1.7px;
+}
+
+/* --------------------------------
+MAIN LAYOUT
+-------------------------------- */
+
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 60px 24px;
+}
+
+.hero {
+padding: 20px 0 42px;
+}
+
+.hero h1 {
+font-size: 52px;
+line-height: 1.08;
+margin: 12px 0;
+font-weight: 600;
+letter-spacing: -2px;
+}
+
+.hero em {
+font-family: 'Playfair Display', serif;
+color: var(--green);
+}
+
+.sub {
+max-width: 560px;
+color: var(--muted);
+line-height: 1.7;
+}
+
+/* --------------------------------
+PANELS
+-------------------------------- */
+
+.panel {
+background: var(--white);
+border: 1px solid var(--line);
+border-radius: 16px;
+padding: 28px;
+margin: 18px 0 24px;
+box-shadow: 0 8px 30px #233a2b08;
+}
+
+h2 {
+font-size: 16px;
+margin: 0 0 22px;
+}
+
+/* --------------------------------
+RESUME UPLOAD BOX
+-------------------------------- */
+
+.resume-upload-box {
+border: 1.5px dashed #a9bbae;
+border-radius: 14px;
+padding: 24px;
+background: #fafcf9;
+}
+
+.upload-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+margin-bottom: 20px;
+}
+
+.upload-header h3 {
+margin: 0 0 6px;
+font-size: 17px;
+}
+
+.upload-header p {
+color: var(--muted);
+font-size: 13px;
+margin: 0;
+line-height: 1.5;
+}
+
+/* Plus button */
+
+.plus-btn {
+width: 44px;
+height: 44px;
+min-width: 44px;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+border-radius: 50%;
+background: var(--green);
+color: white;
+
+font-size: 28px;
+font-weight: 400;
+padding: 0;
+
+cursor: pointer;
+transition: 0.2s ease;
+
+}
+
+.plus-btn:hover {
+background: #144b39;
+transform: scale(1.05);
+}
+
+/* Selected files container */
+
+.selected-files {
+display: flex;
+flex-direction: column;
+gap: 9px;
+}
+
+/* Empty state */
+
+.empty-upload {
+text-align: center;
+padding: 25px 10px;
+color: #89958d;
+font-size: 13px;
+}
+
+/* Individual file row */
+
+.file-item {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 12px;
+
+padding: 12px 14px;
+
+background: white;
+border: 1px solid var(--line);
+border-radius: 9px;
+
+min-width: 0;
+
+}
+
+.file-details {
+display: flex;
+align-items: center;
+gap: 10px;
+min-width: 0;
+}
+
+.file-icon {
+font-size: 20px;
+}
+
+.file-info {
+min-width: 0;
+}
+
+.file-name {
+font-size: 13px;
+font-weight: 600;
+
+overflow-wrap: anywhere;
+
+}
+
+.file-size {
+color: var(--muted);
+font-size: 11px;
+margin-top: 3px;
+}
+
+/* Remove file button */
+
+.remove-file {
+border: none;
+background: #fff0f0;
+color: #d04444;
+
+width: 28px;
+height: 28px;
+min-width: 28px;
+
+padding: 0;
+border-radius: 50%;
+
+font-size: 20px;
+line-height: 1;
+
+cursor: pointer;
+
+}
+
+.remove-file:hover {
+background: #ffdddd;
+}
+
+/* File count */
+
+.file-count {
+color: var(--muted);
+font-size: 12px;
+font-weight: 600;
+margin: 18px 0;
+}
+
+/* Main upload button */
+
+.upload-btn {
+width: 100%;
+background: var(--green);
+color: white;
+padding: 14px 20px;
+border-radius: 9px;
+font-size: 14px;
+}
+
+.upload-btn:hover:not(:disabled) {
+background: #144b39;
+}
+
+/* --------------------------------
+BUTTONS
+-------------------------------- */
+
+button {
+background: var(--green);
+color: white;
+border: 0;
+border-radius: 9px;
+padding: 13px 20px;
+font: inherit;
+font-weight: 600;
+cursor: pointer;
+}
+
+button:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+/* --------------------------------
+INPUTS AND TEXTAREA
+-------------------------------- */
+
+textarea,
+input {
+font: inherit;
+border: 1px solid var(--line);
+border-radius: 9px;
+padding: 13px;
+width: 100%;
+background: white;
+color: var(--ink);
+}
+
+textarea {
+resize: vertical;
+}
+
+textarea:focus,
+input:focus {
+outline: none;
+border-color: var(--green);
+}
+
+/* --------------------------------
+SEARCH SECTION
+-------------------------------- */
+
+.row {
+display: flex;
+gap: 14px;
+align-items: end;
+margin-top: 14px;
+}
+
+.row label {
+flex: 0 0 220px;
+font-size: 12px;
+color: var(--muted);
+}
+
+.row label input {
+margin-top: 7px;
+}
+
+.row > input {
+flex: 1;
+}
+
+/* --------------------------------
+STATUS
+-------------------------------- */
+
+.status,
+.muted {
+color: var(--muted);
+font-size: 13px;
+margin-top: 12px;
+line-height: 1.5;
+}
+
+.status:empty {
+display: none;
+}
+
+/* --------------------------------
+CANDIDATE RESULTS
+-------------------------------- */
+
+.card {
+border: 1px solid var(--line);
+padding: 18px;
+border-radius: 12px;
+margin-top: 12px;
+}
+
+.card h3 {
+margin: 0 0 6px;
+}
+
+.score {
+color: var(--green);
+font-weight: 700;
+}
+
+.card p {
+line-height: 1.55;
+color: #536159;
+font-size: 13px;
+white-space: pre-wrap;
+}
+
+/* --------------------------------
+CHAT SECTION
+-------------------------------- */
+
+.chat-log {
+max-height: 300px;
+overflow-y: auto;
+}
+
+.bubble {
+padding: 12px 14px;
+border-radius: 10px;
+margin: 8px 0;
+line-height: 1.5;
+font-size: 14px;
+white-space: pre-wrap;
+overflow-wrap: anywhere;
+}
+
+.user {
+background: var(--pale);
+margin-left: 12%;
+}
+
+.assistant {
+background: #f5f6f3;
+margin-right: 8%;
+}
+
+/* --------------------------------
+FOOTER
+-------------------------------- */
+
+footer {
+text-align: center;
+color: var(--muted);
+font-size: 12px;
+padding: 30px;
+}
+
+/* --------------------------------
+RESPONSIVE DESIGN
+-------------------------------- */
+
+@media (max-width: 600px) {
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.row {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.row label {
+    flex: auto;
+}
+
+header {
+    padding: 0 18px;
+}
+
+.panel {
+    padding: 20px;
+}
+
+.resume-upload-box {
+    padding: 16px;
+}
+
+.tag {
+    font-size: 9px;
+}
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Recruiter Copilot</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="brand">✦ Recruiter Copilot</div>
+    <span class="tag">AI-powered talent search</span>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <p class="eyebrow">RECRUITMENT WORKSPACE</p>
+
+        <h1>
+            Find the right talent,<br>
+            <em>with evidence.</em>
+        </h1>
+
+        <p class="sub">
+            Upload resumes, describe the role, and explore your
+            candidate pool using semantic search and grounded AI.
+        </p>
+
+    </section>
+
+
+    <!-- SECTION 01: RESUME UPLOAD -->
+    <section class="panel">
+
+        <h2>01 / Build your candidate pool</h2>
+
+        <div class="resume-upload-box">
+
+            <div class="upload-header">
+
+                <div>
+                    <h3>Upload resumes</h3>
+
+                    <p>
+                        Add resumes individually or select multiple files together.
+                    </p>
+                </div>
+
+                <button
+                    type="button"
+                    id="addResumeBtn"
+                    class="plus-btn"
+                    aria-label="Add resumes"
+                    title="Add resumes"
+                >
+                    +
+                </button>
+
+            </div>
+
+
+            <!-- Hidden file picker -->
+            <input
+                type="file"
+                id="resumes"
+                accept=".pdf,.docx"
+                multiple
+                hidden
+            >
+
+
+            <!-- Selected files appear here -->
+            <div id="selectedFiles" class="selected-files">
+
+                <div id="emptyUploadMessage" class="empty-upload">
+                    Click + to add your first resume
+                </div>
+
+            </div>
+
+
+            <!-- File count -->
+            <div id="fileCount" class="file-count">
+                0 resumes selected
+            </div>
+
+
+            <!-- Upload button -->
+            <button
+                type="button"
+                id="uploadBtn"
+                class="upload-btn"
+                disabled
+            >
+                Upload & Index Resumes
+            </button>
+
+
+            <!-- Upload status -->
+            <div
+                id="uploadStatus"
+                class="status"
+                aria-live="polite"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 02: CANDIDATE MATCHING -->
+    <section class="panel">
+
+        <h2>02 / Match candidates to a role</h2>
+
+        <textarea
+            id="jd"
+            rows="7"
+            placeholder="Paste the job description here..."
+        ></textarea>
+
+        <div class="row">
+
+            <label>
+                Minimum experience (optional)
+
+                <input
+                    id="minExp"
+                    type="number"
+                    min="0"
+                    step="0.5"
+                    placeholder="e.g. 1"
+                >
+
+            </label>
+
+            <button type="button" id="searchBtn">
+                Find candidates
+            </button>
+
+        </div>
+
+        <div id="results"></div>
+
+    </section>
+
+
+    <!-- SECTION 03: AI CHATBOT -->
+    <section class="panel">
+
+        <h2>03 / Ask your candidate pool</h2>
+
+        <p class="muted">
+            Example: Who has built REST APIs in Python?
+            Find evidence of Docker experience.
+        </p>
+
+        <div id="chatLog" class="chat-log"></div>
+
+        <div class="row">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask a question about all indexed candidates..."
+            >
+
+            <button type="button" id="chatBtn">
+                Ask
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    AI Recruiter Copilot · Evidence-grounded candidate discovery
+</footer>
+
+
+<script src="/static/js/app.js"></script>
+
+</body>
+
+</html>
